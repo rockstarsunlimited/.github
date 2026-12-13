@@ -100,7 +100,7 @@
 
 ## WHAT WE DO
 
-**Branding** · **Web** · **Apps** · **Strategy** · **Motion** · **Film** · **AI & Automation**
+**Branding** · **Web** · **Apps** · **Strategy** · **AI & Automation**
 
 <p>
   <a href="https://rockstarsunlimited.co/#services"><strong>Services</strong></a>
