@@ -8,7 +8,7 @@
 
   <h1>UNLIMITED AGENCY</h1>
 
-  <p>We turn unseen possibilities into brands, products and experiences people can believe in.</p>
+  <p>We create brands, web and apps.</p>
 
   <p>
     <a href="https://rockstarsunlimited.co"><strong>rockstarsunlimited.co</strong></a>
@@ -18,8 +18,6 @@
 </div>
 
 ## OUR CREATIONS
-
-Four products. One studio. Built because we wanted them to exist.
 
 <table>
   <tr>
@@ -31,7 +29,7 @@ Four products. One studio. Built because we wanted them to exist.
         </picture>
       </a>
       <h3><a href="https://sequencetool.com">SEQUENCE</a></h3>
-      <p><sub>A native macOS video editing companion for the repetitive work between camera and timeline.</sub></p>
+      <p><sub>Native macOS video editing companion for the repetitive work between camera and timeline.</sub></p>
       <p>
         <a href="https://sequencetool.com">Website</a>
         ·
@@ -63,7 +61,7 @@ Four products. One studio. Built because we wanted them to exist.
         </picture>
       </a>
       <h3><a href="https://github.com/rockstarsunlimited/flick">FLICK</a></h3>
-      <p><sub>Instant Space switching for macOS, with three-finger swipes and keyboard shortcuts.</sub></p>
+      <p><sub>Instant Space switching for macOS with three-finger swipes and keyboard shortcuts.</sub></p>
       <p>
         <a href="https://github.com/rockstarsunlimited/flick">Source</a>
         ·
@@ -88,34 +86,32 @@ Four products. One studio. Built because we wanted them to exist.
   </tr>
 </table>
 
-## REPOSITORIES
+## OPEN SOURCE
 
-| Repository | What it is | Built with |
+| Project | What it is | Stack |
 | :-- | :-- | :-- |
-| **[sequencetool](https://github.com/rockstarsunlimited/sequencetool)** | Public issue tracker for Sequence, our video editing companion | Swift · Rust |
+| **[starstash](https://github.com/rockstarsunlimited/starstash)** | Park idle Rust state to a pluggable snapshot store ([crates.io](https://crates.io/crates/starstash) · [docs](https://docs.rs/starstash)) | Rust |
+| **[starwatch](https://github.com/rockstarsunlimited/starwatch)** | Zero-CPU child exit watcher via macOS/BSD kqueue, Windows handles, or waitid ([crates.io](https://crates.io/crates/starwatch) · [docs](https://docs.rs/starwatch)) | Rust |
 | **[starshot](https://github.com/rockstarsunlimited/starshot)** | Screenshot transport for humans, local agents and browser automation | TypeScript · Cloudflare |
-| **[flick](https://github.com/rockstarsunlimited/flick)** | Tiny, privacy-first macOS app for immediate Space switching | C · macOS |
-| **[tune432](https://github.com/rockstarsunlimited/tune432)** | Command-line tool for safely retuning FLAC albums | Rust |
-| **[homebrew-sequence](https://github.com/rockstarsunlimited/homebrew-sequence)** | Official Homebrew tap for the `sq` command-line interface | Ruby |
-| **[homebrew-starshot](https://github.com/rockstarsunlimited/homebrew-starshot)** | Official Homebrew tap for Starshot | Ruby |
+| **[flick](https://github.com/rockstarsunlimited/flick)** | Privacy-first macOS app for immediate Space switching | C · macOS |
+| **[tune432](https://github.com/rockstarsunlimited/tune432)** | CLI for safely retuning FLAC albums | Rust |
+| **[sequencetool](https://github.com/rockstarsunlimited/sequencetool)** | Public issue tracker for Sequence | Swift · Rust |
+| **[homebrew-sequence](https://github.com/rockstarsunlimited/homebrew-sequence)** | Homebrew tap for the `sq` CLI | Ruby |
+| **[homebrew-starshot](https://github.com/rockstarsunlimited/homebrew-starshot)** | Homebrew tap for Starshot | Ruby |
 
 ## WHAT WE DO
 
-**Strategy** · **Branding** · **Web design and development** · **Apps** · **Motion** · **Photography** · **Film** · **AI and automation**
-
-We bring strategy, design, technology and production together under one roof, from the first sketch to the final build.
+**Branding** · **Web** · **Apps** · **Strategy** · **Motion** · **Film** · **AI & Automation**
 
 <p>
-  <a href="https://rockstarsunlimited.co/#services"><strong>Explore our services</strong></a>
+  <a href="https://rockstarsunlimited.co/#services"><strong>Services</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://rockstarsunlimited.co/projects/"><strong>See selected work</strong></a>
+  <a href="https://rockstarsunlimited.co/projects/"><strong>Selected work</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://rockstarsunlimited.co/articles/"><strong>Read our notes</strong></a>
+  <a href="https://rockstarsunlimited.co/articles/"><strong>Notes</strong></a>
 </p>
 
 ## SAY HELLO
-
-Have an idea, a problem or a deadline? We will help you find the clearest way forward.
 
 <p>
   <a href="https://rockstarsunlimited.co/start/"><strong>Start a project</strong></a>
