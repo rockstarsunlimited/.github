@@ -95,7 +95,6 @@
 | **[starshot](https://github.com/rockstarsunlimited/starshot)** | Screenshot transport for humans, local agents and browser automation | TypeScript · Cloudflare |
 | **[flick](https://github.com/rockstarsunlimited/flick)** | Privacy-first macOS app for immediate Space switching | C · macOS |
 | **[tune432](https://github.com/rockstarsunlimited/tune432)** | CLI for safely retuning FLAC albums | Rust |
-| **[sequencetool](https://github.com/rockstarsunlimited/sequencetool)** | Public issue tracker for Sequence | Swift · Rust |
 | **[homebrew-sequence](https://github.com/rockstarsunlimited/homebrew-sequence)** | Homebrew tap for the `sq` CLI | Ruby |
 | **[homebrew-starshot](https://github.com/rockstarsunlimited/homebrew-starshot)** | Homebrew tap for Starshot | Ruby |
 
