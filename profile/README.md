@@ -115,8 +115,6 @@
 <p>
   <a href="https://rockstarsunlimited.co/start/"><strong>Start a project</strong></a>
   &nbsp;·&nbsp;
-  <a href="mailto:contact@rockstarsunlimited.co"><strong>contact@rockstarsunlimited.co</strong></a>
-  &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/company/rockstarsunlimited/"><strong>LinkedIn</strong></a>
 </p>
 
