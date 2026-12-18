@@ -90,6 +90,7 @@
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
+| **[starpipe](https://github.com/rockstarsunlimited/starpipe)** | Drain child-process pipes without deadlocking or hanging on descendant pipe holders ([crates.io](https://crates.io/crates/starpipe) · [docs](https://docs.rs/starpipe)) | Rust |
 | **[starstash](https://github.com/rockstarsunlimited/starstash)** | Park idle Rust state to a pluggable snapshot store ([crates.io](https://crates.io/crates/starstash) · [docs](https://docs.rs/starstash)) | Rust |
 | **[starwatch](https://github.com/rockstarsunlimited/starwatch)** | Zero-CPU child exit watcher via macOS/BSD kqueue, Windows handles, or waitid ([crates.io](https://crates.io/crates/starwatch) · [docs](https://docs.rs/starwatch)) | Rust |
 | **[starshot](https://github.com/rockstarsunlimited/starshot)** | Screenshot transport for humans, local agents and browser automation | TypeScript · Cloudflare |
